@@ -1,0 +1,130 @@
+/* Local behavior for the standalone HTML template. Original visual styles are in assets/. */
+[hidden] {
+  display: none !important;
+}
+
+.slider-wrapper > .slider {
+  opacity: 1 !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.slider-wrapper > .slider > .section {
+  display: flex;
+  width: 100%;
+  position: relative !important;
+  left: auto !important;
+  visibility: visible !important;
+}
+
+.slider-wrapper > .slider > .section:not(.template-active) {
+  display: none;
+}
+
+.slider-wrapper > .loading-spin {
+  display: none;
+}
+
+.slider [data-animate],
+[data-animate] {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+
+.row-slider {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  opacity: 1 !important;
+}
+
+.row-slider > .col {
+  flex-shrink: 0;
+  scroll-snap-align: start;
+  position: relative !important;
+  left: auto !important;
+}
+
+.template-dots {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  gap: 6px;
+}
+
+.template-dots button {
+  margin: 0;
+  padding: 0;
+  width: 22px;
+  min-height: 3px;
+  height: 3px;
+  border: 0;
+  background: #c9c9c9;
+}
+
+.template-dots button[aria-pressed="true"] {
+  background: #ed151c;
+}
+
+.template-dialog {
+  border: 0;
+  border-radius: 16px;
+  padding: 32px;
+  width: min(760px, calc(100% - 32px));
+  max-height: 90dvh;
+}
+
+.template-dialog::backdrop {
+  background: rgb(0 0 0 / 60%);
+}
+
+.template-dialog form {
+  display: flex;
+  justify-content: flex-end;
+  margin: -12px -12px 0 0;
+}
+
+.template-dialog button {
+  min-width: 40px;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  color: #111;
+  font-size: 26px;
+  background: transparent;
+}
+
+.template-dialog-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.template-dialog img {
+  width: 100%;
+}
+
+.template-dialog-content--text {
+  grid-template-columns: 1fr;
+}
+
+.template-search-status {
+  margin: 0;
+  padding: 12px 20px;
+  text-align: center;
+  background: #fff2f2;
+  color: #111;
+}
+
+@media (max-width: 549px) {
+  .template-dialog-content {
+    grid-template-columns: 1fr;
+  }
+}

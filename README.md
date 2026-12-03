@@ -11,6 +11,8 @@ npm run dev
 
 Mở http://localhost:3000. Để chạy production:
 
+Template thời trang bóng đá xem riêng tại http://localhost:3000/templates/football-fashion/index.html. Trang chủ vẫn là Matchwise.
+
 ```sh
 npm run build
 npm start

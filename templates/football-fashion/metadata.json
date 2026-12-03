@@ -1,0 +1,73 @@
+{
+  "origin": "https://www.skybet.work",
+  "basePath": "/templates/football-fashion/",
+  "siteName": "Thời trang thể thao",
+  "image": "assets/cdn.338sport.com.vn/wp-content/uploads/2026/07/JPEG.jpg",
+  "imageAlt": "Áo bóng đá và thời trang thể thao",
+  "pages": {
+    "index.html": {
+      "title": "Cửa hàng áo bóng đá và thời trang thể thao",
+      "description": "Chuyên cung cấp áo bóng đá và đồ thể thao. Khám phá áo câu lạc bộ, áo đội tuyển, áo thiết kế và đồng phục thể thao."
+    },
+    "ao-bong-da.html": {
+      "title": "Áo bóng đá câu lạc bộ, đội tuyển và áo thiết kế",
+      "description": "Khám phá danh mục áo bóng đá: áo câu lạc bộ, áo đội tuyển, áo không logo và áo thiết kế cho đội bóng."
+    },
+    "ao-doi-tuyen.html": {
+      "title": "Áo bóng đá đội tuyển quốc gia",
+      "description": "Khám phá các mẫu áo bóng đá đội tuyển quốc gia, trang phục sân nhà, sân khách và áo khởi động."
+    },
+    "ao-cau-lac-bo.html": {
+      "title": "Áo bóng đá câu lạc bộ",
+      "description": "Bộ sưu tập áo bóng đá câu lạc bộ với hình ảnh mẫu áo, màu sắc và thông tin sản phẩm."
+    },
+    "ao-thiet-ke.html": {
+      "title": "Áo bóng đá thiết kế và đồng phục đội bóng",
+      "description": "Tham khảo mẫu áo bóng đá thiết kế, phối màu đồng phục và phong cách trang phục dành cho đội bóng."
+    },
+    "ao-bong-ro.html": {
+      "title": "Áo bóng rổ và đồng phục thể thao",
+      "description": "Khám phá các mẫu áo bóng rổ, trang phục thi đấu và đồng phục cho đội bóng rổ."
+    },
+    "ao-bong-chuyen.html": {
+      "title": "Áo bóng chuyền và trang phục thi đấu",
+      "description": "Danh mục áo bóng chuyền và đồng phục thể thao dành cho đội tuyển và câu lạc bộ."
+    },
+    "ao-pickleball.html": {
+      "title": "Áo Pickleball và thời trang thể thao",
+      "description": "Danh mục áo Pickleball và trang phục thể thao dành cho tập luyện, thi đấu và hoạt động ngoài trời."
+    },
+    "ao-chay-bo.html": {
+      "title": "Áo chạy bộ và trang phục vận động",
+      "description": "Danh mục áo chạy bộ và trang phục thể thao dành cho tập luyện và vận động."
+    },
+    "ao-cau-long.html": {
+      "title": "Áo cầu lông và đồng phục thể thao",
+      "description": "Danh mục áo cầu lông và trang phục thể thao cho hoạt động tập luyện, thi đấu và đội nhóm."
+    },
+    "phu-kien-the-thao.html": {
+      "title": "Phụ kiện thể thao và bóng đá",
+      "description": "Tham khảo phụ kiện thể thao, phụ kiện bóng đá và đồ dùng phục vụ tập luyện, thi đấu."
+    },
+    "blog.html": {
+      "title": "Tin tức áo bóng đá và thời trang thể thao",
+      "description": "Tin tức về áo bóng đá, đồng phục đội nhóm, xu hướng thiết kế và trang phục thể thao."
+    },
+    "gioi-thieu.html": {
+      "title": "Giới thiệu cửa hàng thời trang thể thao",
+      "description": "Thông tin giới thiệu về áo bóng đá, đồng phục thể thao và các nội dung của cửa hàng."
+    },
+    "cua-hang.html": {
+      "title": "Hệ thống cửa hàng và thông tin liên hệ",
+      "description": "Tham khảo địa chỉ và thông tin liên hệ của hệ thống cửa hàng trang phục, đồng phục thể thao."
+    },
+    "quy-trinh-dat-hang.html": {
+      "title": "Quy trình đặt áo bóng đá và đồng phục thể thao",
+      "description": "Tìm hiểu các bước lựa chọn mẫu áo, trao đổi thiết kế, xác nhận đơn hàng và nhận đồng phục thể thao."
+    },
+    "khuyen-mai.html": {
+      "title": "Ưu đãi áo bóng đá và đồng phục đội nhóm",
+      "description": "Tham khảo thông tin chương trình ưu đãi và các nội dung khuyến mãi dành cho trang phục thể thao."
+    }
+  }
+}

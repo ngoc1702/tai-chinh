@@ -1,0 +1,25 @@
+{
+  "source": "https://338sport.com.vn/",
+  "createdAt": "2026-12-03T09:45:46.215Z",
+  "type": "standalone-html-template",
+  "pages": [
+    "index.html",
+    "ao-bong-da.html",
+    "ao-doi-tuyen.html",
+    "ao-cau-lac-bo.html",
+    "ao-thiet-ke.html",
+    "ao-bong-ro.html",
+    "ao-bong-chuyen.html",
+    "ao-pickleball.html",
+    "ao-chay-bo.html",
+    "ao-cau-long.html",
+    "phu-kien-the-thao.html",
+    "blog.html",
+    "gioi-thieu.html",
+    "cua-hang.html",
+    "quy-trinh-dat-hang.html",
+    "khuyen-mai.html"
+  ],
+  "assets": 218,
+  "failures": []
+}
