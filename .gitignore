@@ -2,6 +2,7 @@
 
 # dependencies
 /node_modules
+/.clone-source/
 /.pnp
 .pnp.*
 .yarn/*
@@ -21,7 +22,6 @@
 /build
 
 # misc
-/.data/
 .DS_Store
 *.pem
 

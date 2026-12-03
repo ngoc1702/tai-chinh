@@ -1,18 +1,15 @@
 import type { Metadata } from "next";
-import "./site.css";
-import { SiteHeader, SiteFooter } from "./site-chrome";
+import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Skybet | A Clearer Perspective on Finance",
-  description: "Understand credit cards, banking, mortgages, loans, insurance, and investing with Skybet. Clear guides for your next financial decision.",
+  title: "Matchwise – Sports betting tips community",
+  description: "Sports tips, match information, football kits and the Matchwise academy.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html
-      lang="en"
-    >
-      <body><SiteHeader />{children}<SiteFooter /></body>
+    <html lang="en-US">
+      <body>{children}</body>
     </html>
   );
 }

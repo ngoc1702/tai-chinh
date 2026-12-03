@@ -1,45 +1,37 @@
-# Skybet
+# Matchwise HTML copy
 
-A multipage English finance website built with Next.js and React.
+Bản sao giao diện công khai của https://1cwinzz.com, chạy trong dự án Next.js hiện tại. HTML, CSS, font, ảnh và SVG được lưu cục bộ để giữ giao diện gốc trên desktop và mobile.
 
-## Run
+## Chạy dự án
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Production validation: `npm run build`. Run the production build with `npm start`.
+Mở http://localhost:3000. Để chạy production:
 
-## Structure
+```sh
+npm run build
+npm start
+```
 
-- `/`: finance homepage and guide search.
-- `/topics` and `/topics/[slug]`: eight topic collections.
-- `/blog` and `/blog/[slug]`: searchable article library and reading pages.
-- `/blog/prop-firm-review`: original supplied review, with 2026 replaced by 2019.
-- `/contact` and `/privacy`: contact form, example business details, FAQ, and privacy notice.
-- `/learn`, `/about`, `/disclosures`: learning and editorial information.
+## Nội dung
 
-`app/site.css` contains the shared styles. Article summaries and topic data are in
-`app/catalog.ts`; the preserved review is in `app/article.json`.
+- `content/matchwise/pages/index.html`: HTML trang chủ, có thể sửa trực tiếp.
+- `content/matchwise/pages/`: 439 trang HTML công khai, bao gồm bài viết, trận đấu, áo đấu, chuyên mục và trang thông tin.
+- `public/matchwise/`: CSS, JavaScript, font, hình ảnh, biểu tượng gốc và favicon cục bộ.
+- `app/[[...slug]]/route.ts`: phục vụ tài liệu HTML đầy đủ tại URL gốc, tìm kiếm cục bộ và bộ lọc áo đấu.
+- `content/matchwise/source.json`: nguồn, thời điểm tải và kết quả tải tài nguyên.
 
-Reference images and extracted SVGs are stored locally in
-`public/assets/nerdwallet`. Their source URLs are recorded in `sources.json` in
-that directory. `app/reference-media.tsx` centralizes image mappings, and
-`app/ui-icons.tsx` uses those SVG assets for interface icons.
+Các liên kết nội bộ trỏ về dự án cục bộ. Menu mobile, bộ lọc môn thể thao và định dạng odds sử dụng JavaScript của giao diện gốc. Font và hình ảnh không cần kết nối tới website nguồn khi xem.
 
-Article bookmarks are stored in the current browser's local storage. Searches
-and topic filters run locally; no account or backend service is required.
+Đây là bản chụp HTML của nội dung công khai; lịch trận và số liệu không tự cập nhật. Đăng nhập, tạo tài khoản, đăng tip và đánh giá cần backend WordPress, chưa được triển khai. Nút đăng nhập mở trang thông báo cục bộ. Các liên kết tham khảo bên ngoài vẫn giữ nguyên.
 
-The journal contains fourteen articles, including ten additional explainers in
-`app/additional-posts.ts`. All publication dates are in 2019. The original review
-is pinned above the searchable, sortable, paginated article collection.
+## Tải lại từ nguồn
 
-Contact details are explicitly marked as examples. `POST /api/contact` validates
-and saves inquiries to `.data/contact-messages.ndjson` (ignored by Git). This
-requires a writable Node server filesystem. No email delivery is configured;
-connect a monitored inbox and durable storage before a public deployment.
+```sh
+node scripts/mirror-site.mjs
+```
 
-The learning center and selected topic pages include illustrative savings, fixed
-loan payment, and monthly budget calculators. Their calculation assumptions are
-shown alongside the results; no live rate feed or lender quote is used.
+Script đọc sitemap, tải trang công khai và tài nguyên, chuyển URL sang cục bộ, bỏ script theo dõi và ghi các chỉ mục. Cache tạm nằm trong `.clone-source/` (không đưa vào Git). Chạy lại sẽ ghi đè các HTML đã chỉnh sửa; đổi tên hoặc sao lưu file cần giữ trước khi chạy. Xóa cache nếu muốn lấy nội dung mới từ nguồn.

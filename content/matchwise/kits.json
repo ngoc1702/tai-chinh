@@ -1,0 +1,1730 @@
+{
+  "/kit/aston-villa-2026-27-home-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/aston-villa-2026-27-away-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/bournemouth-2026-27-home-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "mrq"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/aston-villa-2026-27-third-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/bournemouth-2026-27-third-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "mrq"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/bournemouth-2026-27-away-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "mrq"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/everton-2026-27-home-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "stake-com"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/everton-2026-27-third-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "stake-com"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/everton-2026-27-away-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "stake-com"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/nottingham-forest-2026-27-home-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "ballys-intralot"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/nottingham-forest-2026-27-away-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "ballys-intralot"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/sunderland-2026-27-home-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "shuffle"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/sunderland-2026-27-away-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "shuffle"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/sunderland-2026-27-third-kit/": {
+    "leagues": [
+      "premier-league"
+    ],
+    "sponsors": [
+      "shuffle"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/birmingham-city-2026-27-home-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "coral"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/birmingham-city-2026-27-third-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "coral"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/birmingham-city-2026-27-away-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "coral"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/cardiff-city-2026-27-home-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "dragonbet"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "home"
+  },
+  "/kit/middlesbrough-2026-27-away-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "midnite"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/middlesbrough-2026-27-home-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "midnite"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/middlesbrough-2026-27-third-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "midnite"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/preston-north-end-2026-27-home-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "pub-casino"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "home"
+  },
+  "/kit/preston-north-end-2026-27-away-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "pub-casino"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "away"
+  },
+  "/kit/preston-north-end-2026-27-third-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "pub-casino"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "third"
+  },
+  "/kit/queens-park-rangers-2026-27-away-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "mrq"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/sheffield-united-2026-27-home-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "midnite"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/queens-park-rangers-2026-27-third-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "mrq"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/sheffield-united-2026-27-away-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "midnite"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/stoke-city-2026-27-away-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "bet365"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/sheffield-united-2026-27-third-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "midnite"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/stoke-city-2026-27-home-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "bet365"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/wolverhampton-wanderers-2026-27-home-kit/": {
+    "leagues": [
+      "efl-championship"
+    ],
+    "sponsors": [
+      "midnite"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/atalanta-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "snaifun"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/atalanta-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "snaifun"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/cagliari-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/cagliari-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/como-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "pokerstars-news"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/fiorentina-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/fiorentina-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/fiorentina-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/genoa-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/inter-milan-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "betsson"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/inter-milan-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "betsson"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/inter-milan-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "betsson"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/lazio-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "kaiyunsports-news"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/lazio-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "kaiyunsports-news"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/lazio-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "kaiyunsports-news"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/lecce-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "betitalypay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/lecce-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "betitalypay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/monza-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "dazn-bet-club"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/lecce-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "betitalypay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/monza-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "dazn-bet-club"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/monza-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "dazn-bet-club"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/parma-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "admiralbet-news"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/parma-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "admiralbet-news"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/parma-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "admiralbet-news"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/roma-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "eurobet-live"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/roma-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "eurobet-live"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/roma-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "eurobet-live"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/torino-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/torino-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/udinese-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/udinese-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "bet365-scores"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/venezia-2026-27-home-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "pokerstars-news"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/venezia-2026-27-away-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "pokerstars-news"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/venezia-2026-27-third-kit/": {
+    "leagues": [
+      "serie-a"
+    ],
+    "sponsors": [
+      "pokerstars-news"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/le-havre-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "zeturf"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "home"
+  },
+  "/kit/le-havre-2026-27-third-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "zeturf"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "third"
+  },
+  "/kit/le-havre-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "zeturf"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "away"
+  },
+  "/kit/lyon-2026-27-third-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "third"
+  },
+  "/kit/lyon-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "home"
+  },
+  "/kit/lyon-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "away"
+  },
+  "/kit/marseille-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "unibet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/marseille-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "unibet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/marseille-2026-27-third-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "unibet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/monaco-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "vbet"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "home"
+  },
+  "/kit/monaco-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "vbet"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "away"
+  },
+  "/kit/nice-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "vbet"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "home"
+  },
+  "/kit/nice-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "vbet"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "away"
+  },
+  "/kit/paris-fc-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "bwin"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "home"
+  },
+  "/kit/paris-fc-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "bwin"
+    ],
+    "placements": [
+      "shorts"
+    ],
+    "type": "away"
+  },
+  "/kit/rennes-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "home"
+  },
+  "/kit/rennes-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "away"
+  },
+  "/kit/strasbourg-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/strasbourg-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/toulouse-2026-27-home-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "home"
+  },
+  "/kit/alverca-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "placard-pt"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/toulouse-2026-27-away-kit/": {
+    "leagues": [
+      "ligue-1"
+    ],
+    "sponsors": [
+      "winamax"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "away"
+  },
+  "/kit/alverca-2026-27-away-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "placard-pt"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/benfica-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/alverca-2026-27-third-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "placard-pt"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/benfica-2026-27-away-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/benfica-2026-27-third-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/braga-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "solverde-pt"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/casa-pia-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "bwin"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/estrela-da-amadora-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "lebull"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/casa-pia-2026-27-away-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "bwin"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/estrela-da-amadora-2026-27-away-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "lebull"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/porto-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/porto-2026-27-away-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/rio-ave-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "lebull"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/porto-2026-27-third-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/rio-ave-2026-27-away-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "lebull"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/santa-clara-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "lebull"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/sporting-cp-2026-27-home-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/santa-clara-2026-27-away-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "lebull"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/sporting-cp-2026-27-away-kit/": {
+    "leagues": [
+      "primeira-liga"
+    ],
+    "sponsors": [
+      "betano"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/celtic-2026-27-home-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "dafabet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/dundee-united-2026-27-home-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "quinn-casino"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/celtic-2026-27-away-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "dafabet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/celtic-2026-27-third-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "dafabet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/dundee-united-2026-27-away-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "quinn-casino"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/hibernian-2026-27-home-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "sbk"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/hibernian-2026-27-away-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "sbk"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/hibernian-2026-27-third-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "sbk"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/motherwell-2026-27-home-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "kwiff"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "home"
+  },
+  "/kit/motherwell-2026-27-away-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "kwiff"
+    ],
+    "placements": [
+      "back"
+    ],
+    "type": "away"
+  },
+  "/kit/rangers-2026-27-away-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "unibet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/rangers-2026-27-home-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "unibet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/rangers-2026-27-third-kit/": {
+    "leagues": [
+      "scottish-premiership"
+    ],
+    "sponsors": [
+      "unibet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/argentinos-juniors-2026-home-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "mr-bet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/argentinos-juniors-2026-away-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "mr-bet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/atletico-tucuman-2026-home-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "casino-parque"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "home"
+  },
+  "/kit/argentinos-juniors-2026-third-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "mr-bet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/atletico-tucuman-2026-away-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "casino-parque"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "away"
+  },
+  "/kit/atletico-tucuman-2026-third-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "casino-parque"
+    ],
+    "placements": [
+      "sleeve"
+    ],
+    "type": "third"
+  },
+  "/kit/boca-juniors-2026-third-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "betsson"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/huracan-2026-home-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "mr-bet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/huracan-2026-third-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "mr-bet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/huracan-2026-away-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "mr-bet"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/independiente-rivadavia-2026-away-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "sports-bet-ar"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/racing-2026-home-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "betsson"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/racing-2026-away-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "betsson"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/san-lorenzo-2026-home-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "casino-buenos-aires-online"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/san-lorenzo-2026-away-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "casino-buenos-aires-online"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/san-lorenzo-2026-third-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "casino-buenos-aires-online"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/talleres-c-2026-home-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "bplay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/talleres-c-2026-away-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "bplay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/talleres-c-2026-third-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "bplay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/union-2026-home-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "bplay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "home"
+  },
+  "/kit/union-2026-away-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "bplay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/union-2026-third-kit/": {
+    "leagues": [
+      "argentine-primera-division"
+    ],
+    "sponsors": [
+      "bplay"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  },
+  "/kit/reading-2026-27-away-kit/": {
+    "leagues": [
+      "efl-league-one"
+    ],
+    "sponsors": [
+      "mr-vegas"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "away"
+  },
+  "/kit/reading-2026-27-third-kit/": {
+    "leagues": [
+      "efl-league-one"
+    ],
+    "sponsors": [
+      "mr-vegas"
+    ],
+    "placements": [
+      "chest"
+    ],
+    "type": "third"
+  }
+}
