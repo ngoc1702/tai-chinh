@@ -30,6 +30,22 @@ Các liên kết nội bộ trỏ về dự án cục bộ. Menu mobile, bộ l�
 
 Đây là bản chụp HTML của nội dung công khai; lịch trận và số liệu không tự cập nhật. Đăng nhập, tạo tài khoản, đăng tip và đánh giá cần backend WordPress, chưa được triển khai. Nút đăng nhập mở trang thông báo cục bộ. Các liên kết tham khảo bên ngoài vẫn giữ nguyên.
 
+## Kiểm tra phân phối và log
+
+Hai giao diện dùng URL riêng: Matchwise tại `/`, cửa hàng tại `/templates/football-fashion/index.html`. Không chọn giao diện theo bot, IP, ngôn ngữ hoặc nguồn truy cập. HTML và metadata nằm trong các file HTML do route trả trực tiếp; metadata trong `app/layout.tsx` không ghi đè các tài liệu này.
+
+HTML, chuyển hướng và lỗi dùng `Cache-Control: no-store`, kèm chỉ thị không lưu cache CDN. Tài nguyên template vẫn dùng `no-cache` để trình duyệt phải kiểm tra lại trước khi dùng bản đã lưu.
+
+Mỗi phản hồi GET/HEAD của hai route có `X-Request-ID`. HTML, chuyển hướng và lỗi ghi một dòng JSON vào console gồm `event`, `route`, `requestId`, `status`, `durationMs`. Trên Vercel, dùng Runtime Logs để tra mã request này. Lỗi bất ngờ ghi `request_error` và trả 500 chung; không ghi IP, cookie, user-agent, URL hoặc nội dung tìm kiếm. Không có tác vụ theo dõi tự động hay cảnh báo bên ngoài được tạo.
+
+```sh
+npm test
+npm run check:delivery
+npm run check:delivery -- https://www.skybet.work
+```
+
+`npm test` dùng khả năng đọc TypeScript tích hợp của Node.js 22.18+; đã kiểm tra bằng Node.js 24. Lệnh kiểm tra phân phối cần website đang chạy. Lệnh thứ ba dùng sau khi deploy bản cập nhật: kiểm tra 20 trang, đối chiếu HTML giữa hai ngôn ngữ và AdsBot, metadata cửa hàng, CSP, cache, tài nguyên, chuyển hướng, 404 và tìm kiếm. Các trang được kiểm tra phải trả cùng HTML ở mọi profile; bộ kiểm thử không thay đổi cách website phân phối nội dung.
+
 ## Tải lại từ nguồn
 
 ```sh

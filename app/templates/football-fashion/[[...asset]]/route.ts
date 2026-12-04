@@ -1,5 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
+import { fashionSecurityHeaders } from "@/lib/security-headers";
+import { observeRequest } from "@/lib/request-observer";
 
 const templateRoot = path.join(process.cwd(), "templates", "football-fashion");
 const contentTypes: Record<string, string> = {
@@ -20,9 +22,11 @@ const contentTypes: Record<string, string> = {
   ".eot": "application/vnd.ms-fontobject",
 };
 
-export async function GET(
+type TemplateContext = { params: Promise<{ asset?: string[] }> };
+
+async function serveTemplate(
   request: Request,
-  { params }: { params: Promise<{ asset?: string[] }> },
+  { params }: TemplateContext,
 ) {
   const { asset = [] } = await params;
   if (!asset.length) {
@@ -40,12 +44,13 @@ export async function GET(
   }
 
   try {
-    const contents = await readFile(filename);
+    const contents = await readFile(filename );
     return new Response(new Uint8Array(contents), {
       headers: {
         "Content-Type": contentType,
         "Cache-Control": "no-cache",
         "X-Content-Type-Options": "nosniff",
+        ...(contentType.startsWith("text/html") ? fashionSecurityHeaders : {}),
       },
     });
   } catch (error) {
@@ -54,4 +59,8 @@ export async function GET(
     }
     throw error;
   }
+}
+
+export async function GET(request: Request, context: TemplateContext) {
+  return observeRequest("football-fashion", () => serveTemplate(request, context));
 }

@@ -3,6 +3,8 @@ import path from "node:path";
 import manifestData from "@/content/matchwise/manifest.json";
 import searchData from "@/content/matchwise/search.json";
 import kitData from "@/content/matchwise/kits.json";
+import { legacySecurityHeaders } from "@/lib/security-headers";
+import { observeRequest } from "@/lib/request-observer";
 
 const manifest: Record<string, string> = manifestData;
 const kits: Record<string, { leagues: string[]; sponsors: string[]; placements: string[]; type: string }> = kitData;
@@ -65,7 +67,7 @@ function filterKits(html: string, params: URLSearchParams) {
   });
 }
 
-export async function GET(request: Request) {
+async function servePage(request: Request) {
   const url = new URL(request.url);
   const pathname = url.pathname === "/" ? "/" : url.pathname.replace(/\/$/, "") + "/";
   const isLogin = pathname === "/login/" || pathname === "/wp-login.php/";
@@ -95,8 +97,11 @@ export async function GET(request: Request) {
     status,
     headers: {
       "Content-Type": "text/html; charset=utf-8",
-      "X-Content-Type-Options": "nosniff",
-      "Referrer-Policy": "same-origin",
+      ...legacySecurityHeaders,
     },
   });
+}
+
+export async function GET(request: Request) {
+  return observeRequest("matchwise", () => servePage(request));
 }
