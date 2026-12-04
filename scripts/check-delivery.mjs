@@ -27,7 +27,11 @@ for (const path of pages) {
     assert(csp.includes("object-src 'none'"), path);
     const html = await response.text();
     const file = path.startsWith(metadata.basePath) ? path.slice(metadata.basePath.length) : null;
-    if (file) assert(html.includes(`<title>${metadata.pages[file].title}</title>`), path);
+    if (file) {
+      assert(html.includes(`<title>${metadata.pages[file].title}</title>`), path);
+      assert.equal((html.match(/<h1\b/gi) || []).length, 1, `Expected one H1: ${path}`);
+    }
+    if (path === "/") assert(/<meta\b[^>]*name=["']description["']/i.test(html), "Homepage description missing");
     return digest(html);
   }));
   assert.equal(new Set(results).size, 1, `Content differs by user agent or language: ${path}`);
@@ -50,4 +54,24 @@ for (const path of ["/missing-delivery-check", metadata.basePath + "missing.html
 const attack = await get('/?s=%22%3E%3Cscript%3Ealert(1)%3C%2Fscript%3E');
 assert.equal(attack.status, 200);
 assert(!(await attack.text()).includes("<script>alert(1)</script>"));
-console.log(`PASS: ${pages.length} pages return identical HTML for all three profiles; metadata, CSP, cache, assets, redirects, 404 and search checks passed.`);
+const robots = await get("/robots.txt");
+assert.equal(robots.status, 200);
+assert.match(robots.headers.get("Content-Type") || "", /text\/plain/i);
+const robotsText = await robots.text();
+assert.match(robotsText, /User-Agent:\s*\*/i);
+assert(robotsText.includes(new URL("/sitemap.xml", metadata.origin).href));
+const sitemap = await get("/sitemap.xml");
+assert.equal(sitemap.status, 200);
+assert.match(sitemap.headers.get("Content-Type") || "", /xml/i);
+const sitemapText = await sitemap.text();
+const manifest = JSON.parse(await readFile(new URL("../content/matchwise/manifest.json", import.meta.url), "utf8"));
+assert.equal((sitemapText.match(/<loc>/g) || []).length, Object.keys(manifest).length + Object.keys(metadata.pages).length);
+for (const path of ["/", metadata.basePath + "index.html"]) {
+  assert(sitemapText.includes(`<loc>${new URL(path, metadata.origin).href}</loc>`), path);
+  const head = await fetch(new URL(path, base), { method: "HEAD", signal: AbortSignal.timeout(20000) });
+  assert.equal(head.status, 200, path);
+  assert.match(head.headers.get("Content-Type") || "", /text\/html/i);
+  assert.equal(head.headers.get("Cache-Control"), "no-store", path);
+  assert.equal(await head.text(), "", path);
+}
+console.log(`PASS: ${pages.length} pages return identical HTML for all three profiles; metadata, H1, CSP, cache, assets, redirects, 404, search, robots, sitemap and HEAD checks passed.`);

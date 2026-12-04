@@ -46,6 +46,8 @@ npm run check:delivery -- https://www.skybet.work
 
 `npm test` dùng khả năng đọc TypeScript tích hợp của Node.js 22.18+; đã kiểm tra bằng Node.js 24. Lệnh kiểm tra phân phối cần website đang chạy. Lệnh thứ ba dùng sau khi deploy bản cập nhật: kiểm tra 20 trang, đối chiếu HTML giữa hai ngôn ngữ và AdsBot, metadata cửa hàng, CSP, cache, tài nguyên, chuyển hướng, 404 và tìm kiếm. Các trang được kiểm tra phải trả cùng HTML ở mọi profile; bộ kiểm thử không thay đổi cách website phân phối nội dung.
 
+Bộ kiểm thử cũng kiểm tra mô tả trang chủ, một H1 cho mỗi trang cửa hàng, GET/HEAD, `/robots.txt` và `/sitemap.xml`. Sitemap liệt kê cả 439 trang Matchwise và 16 trang cửa hàng đang được phục vụ. Việc các kiểm tra kỹ thuật đạt không xác nhận website đã được Google lập chỉ mục hoặc quảng cáo đã được duyệt.
+
 ## Tải lại từ nguồn
 
 ```sh
